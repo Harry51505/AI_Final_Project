@@ -1,0 +1,9 @@
+{
+  "model_type": "Supervised multi-class text classification",
+  "vectorizer": "TF-IDF",
+  "classifier": "LinearSVC",
+  "target_column": "label_strength",
+  "input_text": "Combined resume text and job posting text",
+  "split_strategy": "Candidate-group holdout when available",
+  "warning": "Predictions reproduce dataset label patterns; labels may not be recruiter-verified."
+}
